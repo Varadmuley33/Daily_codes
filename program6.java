@@ -8,7 +8,7 @@ public class program6
 
         for(i = 1 ; i <= (iNo%2); i++)
         {
-            if((iNo % 2 ) == 0)
+            if((iNo % 2 ) == 0)   
             {
                 System.out.println(i);
             }
