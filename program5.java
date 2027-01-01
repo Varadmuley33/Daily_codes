@@ -4,7 +4,7 @@ class Demo
     {
         int iCnt = 0;
 
-        for(iCnt=0; iCnt<=4; iCnt++)
+        for(iCnt=0; iCnt<=4; iCnt++)   
         {
             System.out.println("Jay Ganesh...");
         }
